@@ -1,6 +1,6 @@
 # Vinicius Cavalheiro Portfolio
 
-Bilingual static portfolio for Vinicius Cavalheiro, focused on backend development, APIs, automation and verifiable AI-assisted engineering.
+Bilingual static portfolio for Vinicius Cavalheiro, focused on backend development, REST APIs, SQL, and automation.
 
 ## Local preview
 
