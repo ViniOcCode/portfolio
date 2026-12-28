@@ -7,8 +7,8 @@ const copy = {
     "navWork": "Work",
     "navProjects": "Projects",
     "navAbout": "About",
-    "role": "Software development / backend",
-    "heroCopy": "APIs, integrations and automation for real operations. Computer Science student with experience delivering paid freelance projects.",
+    "role": "Python / backend & automation",
+    "heroCopy": "Python APIs, integrations, automation and AI workflows for real operations. Computer Science student with experience delivering paid freelance projects.",
     "viewWork": "Explore my work ↓",
     "illustration": "Conceptual illustration / workflows and validation",
     "validation": "VALIDATION",
@@ -41,14 +41,14 @@ const copy = {
     "liveProject": "Live demo ↗",
     "aboutEyebrow": "About / availability",
     "aboutTitle": "Software with purpose.",
-    "aboutCopy1": "Computer Science student at Universidade Cruzeiro do Sul (expected graduation: June 2028), looking for backend or software engineering internships and junior roles — remote across Brazil or hybrid/on-site in São Paulo tech hubs.",
-    "aboutCopy2": "Focused on clean REST APIs, relational data modeling, automated testing, and containerized deployments for real operational workflows.",
+    "aboutCopy1": "Computer Science student at Universidade Cruzeiro do Sul (expected graduation: 2027), looking for Python, backend, automation, or AI-assisted software engineering internships and junior roles — remote (Brazil/global) or hybrid/on-site in Araçatuba, SP.",
+    "aboutCopy2": "Focused on Python backend services, REST APIs, workflow automation, AI integrations, SQL databases, and automated testing for real operational workflows.",
     "english": "English · C1 Advanced (EF SET 66/100)",
     "contact": "Let’s connect on LinkedIn ↗",
     "skillsLabel": "Core skills",
     "footerCopy": "Vinicius Cavalheiro / Software developer",
     "backTop": "Back to top ↑",
-    "description": "Vinicius Cavalheiro — software developer focused on backend, REST APIs, SQL and automation. Explore paid freelance experience and selected projects."
+    "description": "Vinicius Cavalheiro — software developer focused on Python, backend, REST APIs, SQL, automation and AI workflows. Explore paid freelance experience and selected projects."
   },
   "pt": {
     "skip": "Pular para o conteúdo",
@@ -58,8 +58,8 @@ const copy = {
     "navWork": "Experiência",
     "navProjects": "Projetos",
     "navAbout": "Sobre",
-    "role": "Desenvolvimento de software / backend",
-    "heroCopy": "APIs, integrações e automação para operações reais. Estudante de Ciência da Computação com experiência em projetos freelance pagos.",
+    "role": "Python / backend e automação",
+    "heroCopy": "APIs em Python, integrações, automação e fluxos com IA para operações reais. Estudante de Ciência da Computação com experiência em projetos freelance pagos.",
     "viewWork": "Conheça meu trabalho ↓",
     "illustration": "Ilustração conceitual / fluxos e validação",
     "validation": "VALIDAÇÃO",
@@ -92,14 +92,14 @@ const copy = {
     "liveProject": "Demonstração ↗",
     "aboutEyebrow": "Sobre / disponibilidade",
     "aboutTitle": "Software com propósito.",
-    "aboutCopy1": "Curso Ciência da Computação na Universidade Cruzeiro do Sul (previsão: junho de 2028) e busco estágio ou vaga júnior em backend e engenharia de software — remoto no Brasil ou híbrido/presencial em polos de São Paulo.",
-    "aboutCopy2": "Foco em APIs REST bem estruturadas, modelagem relacional, testes automatizados e deploy em containers para operações reais.",
+    "aboutCopy1": "Curso Ciência da Computação na Universidade Cruzeiro do Sul (previsão: 2027) e busco estágio ou vaga júnior em Python, backend, automação e engenharia de software com IA — remoto (Brasil/global) ou híbrido/presencial em Araçatuba/SP.",
+    "aboutCopy2": "Foco em backend com Python, APIs REST, automação de fluxos, integrações com IA, bancos SQL e testes automatizados para operações reais.",
     "english": "Inglês · C1 Avançado (EF SET 66/100)",
     "contact": "Vamos conversar no LinkedIn ↗",
     "skillsLabel": "Principais competências",
     "footerCopy": "Vinicius Cavalheiro / Desenvolvedor de software",
     "backTop": "Voltar ao início ↑",
-    "description": "Vinicius Cavalheiro — desenvolvedor de software com foco em backend, APIs REST, SQL e automação. Conheça minha experiência freelance e projetos selecionados."
+    "description": "Vinicius Cavalheiro — desenvolvedor de software com foco em Python, backend, APIs REST, SQL, automação e fluxos com IA. Conheça minha experiência freelance e projetos selecionados."
   }
 };
 
